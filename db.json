@@ -1,0 +1,150 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Tzvika Pik",
+      "email": "tzvikapik@gmail.com",
+      "password": "12345678",
+      "isAdmin": false
+    },
+    {
+      "id": "2",
+      "name": "Michal Yanai",
+      "email": "michal.yanai@gmail.com",
+      "password": "12345678",
+      "isAdmin": true
+    },
+    {
+      "id": "b1d5",
+      "name": "Monica Geller",
+      "email": "monicageller@walla.com",
+      "password": "12345678",
+      "isAdmin": true
+    },
+    {
+      "id": "4de7",
+      "name": "Ross Geller",
+      "email": "rossgeller@walla.co.il",
+      "password": "12345678",
+      "isAdmin": false
+    },
+    {
+      "id": "f6bd",
+      "name": "Chandler Bing",
+      "email": "chandlerbing@yahoo.com",
+      "password": "12345678",
+      "isAdmin": false
+    },
+    {
+      "id": "7e97",
+      "name": "Shrek",
+      "email": "shrek@gmail.com",
+      "password": "12345678",
+      "isAdmin": false
+    }
+  ],
+  "products": [
+    {
+      "name": "Microsoft Earphones",
+      "price": 45,
+      "category": "Earphones & Headphones",
+      "description": "The Microsoft new earphones with high quality",
+      "image": "https://rukminim1.flixcart.com/image/416/416/k0flmkw0/headphone/u/2/h/queer-original-nokia-microsoft-wh-108-wired-headset-black-original-imafk8c6pjy2rhax.jpeg?q=70",
+      "id": "1",
+      "quantity": 10
+    },
+    {
+      "name": "Microsoft Headphones",
+      "price": 60,
+      "category": "Earphones & Headphones",
+      "description": "The Microsoft new earphones with high quality",
+      "image": "https://m.media-amazon.com/images/I/712lRY36XYS.jpg",
+      "quantity": 9,
+      "id": "2"
+    },
+    {
+      "name": "Asus Vivobook",
+      "price": 3600,
+      "category": "Laptops",
+      "description": "Wondeful laptops",
+      "image": "https://www.asus.com/media/Odin/Websites/global/Series/12.png",
+      "id": "3",
+      "quantity": 2
+    },
+    {
+      "name": "iPad Air",
+      "price": 599,
+      "category": "Tablets & iPads",
+      "description": "Light as a feather, fast as a cheetah",
+      "image": "https://cdn.istores.co.il/image/upload/if_ar_gt_2:1/c_mpad,h_662,w_555/c_fill,h_662,w_555/if_else/c_fill,q_100,w_555/if_end/dpr_2/clients/120106/5f6f1a9b89638aa2a1415d91054fce4d0b8b0b38.jpg",
+      "quantity": 1,
+      "id": "2bd9"
+    },
+    {
+      "name": "iPad Mini",
+      "price": 499,
+      "category": "Tablets & iPads",
+      "description": "Small but great indeed",
+      "image": "https://c-data.co.il/images/thumbs/0021889_ipad-mini-2024-series_600.jpeg",
+      "quantity": 0,
+      "id": "0ac9"
+    },
+    {
+      "id": "871b",
+      "name": "Xiaomi TV Box S (3rd gen)",
+      "price": 80,
+      "category": "Streamers",
+      "description": "Best streamer winner for 2025",
+      "image": "https://www.mi-il.co.il/images/site/products/96a57eff-c933-43dc-abd6-5f881943661d.jpg",
+      "quantity": 1
+    }
+  ],
+  "carts": [
+    {
+      "id": "1",
+      "userId": "1",
+      "products": [],
+      "active": true
+    },
+    {
+      "id": "2",
+      "userId": "2",
+      "products": [],
+      "active": true
+    },
+    {
+      "id": "3",
+      "userId": "b1d5",
+      "products": [
+        {
+          "id": "871b",
+          "name": "Xiaomi TV Box S (3rd gen)",
+          "price": 80,
+          "category": "Streamers",
+          "description": "Best streamer winner for 2025",
+          "image": "https://www.mi-il.co.il/images/site/products/96a57eff-c933-43dc-abd6-5f881943661d.jpg",
+          "quantity": 0
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "4",
+      "userId": "4de7",
+      "products": [],
+      "active": true
+    },
+    {
+      "id": "5",
+      "userId": "f6bd",
+      "products": [],
+      "active": true
+    },
+    {
+      "id": "70b8",
+      "userId": "7e97",
+      "products": [],
+      "active": true
+    }
+  ]
+}
